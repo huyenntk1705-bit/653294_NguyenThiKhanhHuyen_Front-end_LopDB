@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DangNhap</title>
+<style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #ffffff;
+            margin-top: 40px;
+        }
+        h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        td {
+            padding: 5px 8px;
+            font-size: 16px;
+        }
+        input[type="text"], input[type="password"] {
+            width: 190px;
+            height: 22px;
+            padding: 2px 5px;
+            border: 1px solid #b5b5b5;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        .btn-login {
+            padding: 4px 20px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            border: 1px solid #3c7fb1;
+            border-radius: 3px;
+            background: linear-gradient(to bottom, #f2f9fe, #cfe4f5);
+            cursor: pointer;
+        }
+        .btn-reset {
+            padding: 4px 22px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            border: 1px solid #8e8f8f;
+            border-radius: 3px;
+            background: linear-gradient(to bottom, #f4f4f4, #dcdcdc);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+        <table align="center" border="0">
+            <tr>
+                <td colspan="2" align="center">
+                    <h3>ĐĂNG NHẬP DIỄN ĐÀN</h3>
+                </td>
+            </tr>
+            <tr>
+                <td>Tên đăng nhập:</td>
+                <td><input type="text" name="txtUser"></td>
+            </tr>
+            <tr>
+                <td>Mật khẩu:</td>
+                <td><input type="password" name="txtPass"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" class="btn-login" value="Đăng nhập">
+                      
+                    <input type="reset" class="btn-reset" value="Phục hồi">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>

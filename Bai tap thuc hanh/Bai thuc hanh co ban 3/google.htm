@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+</head>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        a {
+            color: #0000cc;
+            text-decoration: underline;
+        }
+        /* Thanh menu trên cùng */
+        .topbar {
+            width: 100%;
+            border-bottom: 1px solid #c9d7f1;
+            padding: 5px 8px;
+            box-sizing: border-box;
+        }
+        .topbar a {
+            margin-right: 7px;
+        }
+        .topbar-right a {
+            margin: 0 3px;
+        }
+        /* Khu vực logo và tìm kiếm */
+        .logo {
+            margin-top: 40px;
+            margin-bottom: 12px;
+        }
+        .logo img {
+            width: 276px;
+            height: auto;
+        }
+        .search-box {
+            width: 470px;
+            height: 22px;
+            padding: 2px 5px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            border-top: 1px solid #7c7c7c;
+            border-left: 1px solid #9a9a9a;
+            border-right: 1px solid #c3c3c3;
+            border-bottom: 1px solid #c3c3c3;
+        }
+        .search-box:focus {
+            outline: none;
+        }
+        .side-links {
+            font-size: 11px;
+            line-height: 1.35;
+            padding-left: 6px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        .btn {
+            margin: 7px 3px 0 3px;
+            padding: 4px 12px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            color: #000000;
+            background: linear-gradient(to bottom, #f9f9f9 0%, #e2e2e2 100%);
+            border: 1px solid #707070;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            border-color: #333333;
+        }
+        /* Chân trang */
+        .footer {
+            margin-top: 32px;
+            text-align: center;
+        }
+        .footer-links {
+            margin-bottom: 14px;
+        }
+        .visited-link {
+            color: #551a8b;
+        }
+        .copyright {
+            font-size: 11px;
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Thanh điều hướng trên cùng (Mục 1 - 10) -->
+    <table class="topbar" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td align="left">
+                <b style="margin-right: 7px;">Web</b>
+                <a href="google.html">Images</a>
+                <a href="google.html">Videos</a>
+                <a href="google.html">Maps</a>
+                <a href="google.html">News</a>
+                <a href="google.html">Shopping</a>
+                <a href="google.html">Gmail</a>
+                <a href="google.html" style="margin-right: 2px;">more</a>
+                <span style="color: #0000cc; font-size: 9px;">▼</span>
+            </td>
+            <td align="right" class="topbar-right">
+                <a href="google.html">iGoogle</a> |
+                <a href="google.html">Search settings</a> |
+                <a href="google.html">Sign in</a>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Logo (Mục 21) -->
+    <div align="center" class="logo">
+        <img src="img/google.jpg" alt="Google">
+    </div>
+
+    <!-- Form tìm kiếm liên kết Google (Mục 16 - 20) -->
+    <form action="http://www.google.com.vn/search" method="get" target="_blank">
+        <table align="center" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+                <td width="130"></td>
+                <td align="center">
+                    <input type="text" name="q" class="search-box">
+                </td>
+                <td width="130" class="side-links">
+                    <a href="google.html">Advanced Search</a><br>
+                    <a href="google.html">Language Tools</a>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td align="center">
+                    <input type="submit" class="btn" value="Google Search">
+                    <input type="submit" name="btnI" class="btn" value="I'm Feeling Lucky">
+                </td>
+                <td></td>
+            </tr>
+        </table>
+    </form>
+
+    <!-- Chân trang (Mục 11 - 15) -->
+    <div class="footer">
+        <div class="footer-links">
+            <a href="google.html">Advertising Programs</a> -
+            <a href="google.html">Business Solutions</a> -
+            <a href="google.html">About Google</a> -
+            <a href="google.html" class="visited-link"><b>Go to Google Vietnam</b></a>
+        </div>
+        <div class="copyright">
+            ©2009 - <a href="google.html">Privacy</a>
+        </div>
+    </div>
+</body>
+</html>

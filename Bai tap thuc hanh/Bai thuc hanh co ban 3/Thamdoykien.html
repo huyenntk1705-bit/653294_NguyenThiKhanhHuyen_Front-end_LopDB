@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #ffffff;
+            margin-top: 40px;
+        }
+        .khung {
+            border: 3px double #000000;
+            padding: 12px 18px;
+            background-color: #ffffff;
+        }
+        h3 {
+            font-size: 19px;
+            margin: 4px 0 14px 0;
+        }
+        td {
+            padding: 3px 4px;
+            font-size: 15px;
+            vertical-align: middle;
+        }
+        input[type="text"] {
+            width: 175px;
+            height: 20px;
+            padding: 1px 4px;
+            border: 1px solid #7f9db9;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        .nhom-checkbox {
+            line-height: 1.55;
+        }
+        .btn {
+            margin-top: 4px;
+            margin-right: 4px;
+            padding: 3px 12px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            color: #000000;
+            background-color: #dcdad5;
+            border: 1px solid #707070;
+            box-shadow: inset 1px 1px 0 #ffffff;
+            cursor: pointer;
+        }
+        .btn:active {
+            box-shadow: inset 1px 1px 2px #808080;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="post">
+        <table class="khung" align="center" border="0" cellpadding="0" cellspacing="0">
+            <tr>
+                <td colspan="3" align="center">
+                    <h3>PHIẾU THĂM DÒ Ý KIẾN</h3>
+                </td>
+            </tr>
+            <tr>
+                <td>Tên đăng nhập:</td>
+                <td><input type="text" name="txtUser"></td>
+                <td>
+                     Giới tính :
+                    <input type="radio" name="radGioiTinh" value="Nam" checked> Nam
+                    <input type="radio" name="radGioiTinh" value="Nu"> Nữ
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3">Những mục bạn thường quan tâm trên Internet</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="2" class="nhom-checkbox">
+                    <input type="checkbox" name="chkQuanTam" value="Tin tuc"> Tin tức<br>
+                    <input type="checkbox" name="chkQuanTam" value="Giai tri"> Giải trí<br>
+                    <input type="checkbox" name="chkQuanTam" value="Goc hoc tap"> Góc học tập<br>
+                    <input type="checkbox" name="chkQuanTam" value="Cac muc khac"> Các mục khác
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="2">
+                    <input type="submit" class="btn" value="Gửi đi">
+                    <input type="reset" class="btn" value="Phục Hồi">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
